@@ -1,12 +1,16 @@
 At the moment, i have not yet decided on how im going to implement a communication system. Possible ways:
 
 
+***
+
 -TCP/IP
 
  -Fast-ish
 
  -...but in my opinion stupid
 
+
+***
 
 -Unix Pipe
 
@@ -18,6 +22,8 @@ At the moment, i have not yet decided on how im going to implement a communicati
 
  -Using StdIn seems nice too
 
+
+***
 
 -Unix Shared Memory
 
